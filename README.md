@@ -116,3 +116,7 @@
 - Day 6 - both parts
 - Day 7 - both parts
 - Day 8 - both parts
+
+## 2026
+
+- Day 1 - both parts
