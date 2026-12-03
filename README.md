@@ -121,3 +121,4 @@
 
 - Day 1 - both parts
 - Day 2 - both parts
+- Day 3 - both parts
